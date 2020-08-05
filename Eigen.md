@@ -62,3 +62,7 @@ app.setController(CustomController);
 # @typeclient/responsive
 
 持久化存储
+
+# Nodejs like
+
+[TypeService](https://github.com/flowxjs/TypeService)
